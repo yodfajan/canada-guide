@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T07:10:26.496Z",
+  "title": "Design System: Saving",
+  "extensions": {
+    "colorMeta": {
+      "tamarind": {
+        "role": "primary",
+        "displayName": "Tamarind",
+        "canonical": "oklch(0.46 0.115 50)",
+        "tonalRamp": [
+          "oklch(0.15 0.064 50)",
+          "oklch(0.26 0.078 50)",
+          "oklch(0.37 0.092 50)",
+          "oklch(0.48 0.106 50)",
+          "oklch(0.6 0.109 50)",
+          "oklch(0.72 0.093 50)",
+          "oklch(0.84 0.078 50)",
+          "oklch(0.95 0.064 50)"
+        ]
+      },
+      "tamarind-wash": {
+        "role": "primary",
+        "displayName": "Tamarind Wash",
+        "canonical": "oklch(0.945 0.03 65)",
+        "tonalRamp": [
+          "oklch(0.15 0.017 65)",
+          "oklch(0.26 0.02 65)",
+          "oklch(0.37 0.024 65)",
+          "oklch(0.48 0.028 65)",
+          "oklch(0.6 0.028 65)",
+          "oklch(0.72 0.024 65)",
+          "oklch(0.84 0.02 65)",
+          "oklch(0.95 0.017 65)"
+        ]
+      },
+      "passbook-paper": {
+        "role": "neutral",
+        "displayName": "Passbook Paper",
+        "canonical": "oklch(0.972 0.007 80)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 80)",
+          "oklch(0.26 0.005 80)",
+          "oklch(0.37 0.006 80)",
+          "oklch(0.48 0.006 80)",
+          "oklch(0.6 0.007 80)",
+          "oklch(0.72 0.006 80)",
+          "oklch(0.84 0.005 80)",
+          "oklch(0.95 0.004 80)"
+        ]
+      },
+      "page-white": {
+        "role": "neutral",
+        "displayName": "Page White",
+        "canonical": "oklch(0.993 0.004 80)",
+        "tonalRamp": [
+          "oklch(0.15 0.002 80)",
+          "oklch(0.26 0.003 80)",
+          "oklch(0.37 0.003 80)",
+          "oklch(0.48 0.004 80)",
+          "oklch(0.6 0.004 80)",
+          "oklch(0.72 0.003 80)",
+          "oklch(0.84 0.003 80)",
+          "oklch(0.95 0.002 80)"
+        ]
+      },
+      "rice-husk": {
+        "role": "neutral",
+        "displayName": "Rice Husk",
+        "canonical": "oklch(0.94 0.009 80)",
+        "tonalRamp": [
+          "oklch(0.15 0.005 80)",
+          "oklch(0.26 0.006 80)",
+          "oklch(0.37 0.007 80)",
+          "oklch(0.48 0.008 80)",
+          "oklch(0.6 0.009 80)",
+          "oklch(0.72 0.007 80)",
+          "oklch(0.84 0.006 80)",
+          "oklch(0.95 0.005 80)"
+        ]
+      },
+      "ledger-ink": {
+        "role": "neutral",
+        "displayName": "Ledger Ink",
+        "canonical": "oklch(0.23 0.012 60)",
+        "tonalRamp": [
+          "oklch(0.15 0.007 60)",
+          "oklch(0.26 0.008 60)",
+          "oklch(0.37 0.01 60)",
+          "oklch(0.48 0.011 60)",
+          "oklch(0.6 0.011 60)",
+          "oklch(0.72 0.01 60)",
+          "oklch(0.84 0.008 60)",
+          "oklch(0.95 0.007 60)"
+        ]
+      },
+      "faded-ink": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(0.4 0.012 60)",
+        "tonalRamp": [
+          "oklch(0.15 0.007 60)",
+          "oklch(0.26 0.008 60)",
+          "oklch(0.37 0.01 60)",
+          "oklch(0.48 0.011 60)",
+          "oklch(0.6 0.011 60)",
+          "oklch(0.72 0.01 60)",
+          "oklch(0.84 0.008 60)",
+          "oklch(0.95 0.007 60)"
+        ]
+      },
+      "pencil-grey": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "oklch(0.5 0.012 60)",
+        "tonalRamp": [
+          "oklch(0.15 0.007 60)",
+          "oklch(0.26 0.008 60)",
+          "oklch(0.37 0.01 60)",
+          "oklch(0.48 0.011 60)",
+          "oklch(0.6 0.011 60)",
+          "oklch(0.72 0.01 60)",
+          "oklch(0.84 0.008 60)",
+          "oklch(0.95 0.007 60)"
+        ]
+      },
+      "ruled-line": {
+        "role": "neutral",
+        "displayName": "Ruled Line",
+        "canonical": "oklch(0.885 0.01 80)",
+        "tonalRamp": [
+          "oklch(0.15 0.006 80)",
+          "oklch(0.26 0.007 80)",
+          "oklch(0.37 0.008 80)",
+          "oklch(0.48 0.009 80)",
+          "oklch(0.6 0.009 80)",
+          "oklch(0.72 0.008 80)",
+          "oklch(0.84 0.007 80)",
+          "oklch(0.95 0.006 80)"
+        ]
+      },
+      "field-edge": {
+        "role": "neutral",
+        "displayName": "Field Edge",
+        "canonical": "oklch(0.64 0.012 70)",
+        "tonalRamp": [
+          "oklch(0.15 0.007 70)",
+          "oklch(0.26 0.008 70)",
+          "oklch(0.37 0.01 70)",
+          "oklch(0.48 0.011 70)",
+          "oklch(0.6 0.011 70)",
+          "oklch(0.72 0.01 70)",
+          "oklch(0.84 0.008 70)",
+          "oklch(0.95 0.007 70)"
+        ]
+      },
+      "income-blue": {
+        "role": "data",
+        "displayName": "Income Blue",
+        "canonical": "oklch(0.55 0.15 255)",
+        "tonalRamp": [
+          "oklch(0.15 0.084 255)",
+          "oklch(0.26 0.102 255)",
+          "oklch(0.37 0.12 255)",
+          "oklch(0.48 0.138 255)",
+          "oklch(0.6 0.142 255)",
+          "oklch(0.72 0.122 255)",
+          "oklch(0.84 0.102 255)",
+          "oklch(0.95 0.084 255)"
+        ]
+      },
+      "spent-charcoal": {
+        "role": "data",
+        "displayName": "Spent Charcoal",
+        "canonical": "oklch(0.42 0.02 60)",
+        "tonalRamp": [
+          "oklch(0.15 0.011 60)",
+          "oklch(0.26 0.014 60)",
+          "oklch(0.37 0.016 60)",
+          "oklch(0.48 0.018 60)",
+          "oklch(0.6 0.019 60)",
+          "oklch(0.72 0.016 60)",
+          "oklch(0.84 0.014 60)",
+          "oklch(0.95 0.011 60)"
+        ]
+      },
+      "gain-green": {
+        "role": "state",
+        "displayName": "Gain Green",
+        "canonical": "oklch(0.47 0.12 150)",
+        "tonalRamp": [
+          "oklch(0.15 0.067 150)",
+          "oklch(0.26 0.082 150)",
+          "oklch(0.37 0.096 150)",
+          "oklch(0.48 0.111 150)",
+          "oklch(0.6 0.113 150)",
+          "oklch(0.72 0.098 150)",
+          "oklch(0.84 0.082 150)",
+          "oklch(0.95 0.067 150)"
+        ]
+      },
+      "loss-red": {
+        "role": "state",
+        "displayName": "Loss Red",
+        "canonical": "oklch(0.5 0.17 27)",
+        "tonalRamp": [
+          "oklch(0.15 0.095 27)",
+          "oklch(0.26 0.116 27)",
+          "oklch(0.37 0.136 27)",
+          "oklch(0.48 0.157 27)",
+          "oklch(0.6 0.161 27)",
+          "oklch(0.72 0.138 27)",
+          "oklch(0.84 0.116 27)",
+          "oklch(0.95 0.095 27)"
+        ]
+      },
+      "check-wash": {
+        "role": "state",
+        "displayName": "Check Wash",
+        "canonical": "oklch(0.95 0.055 95)",
+        "tonalRamp": [
+          "oklch(0.15 0.031 95)",
+          "oklch(0.26 0.037 95)",
+          "oklch(0.37 0.044 95)",
+          "oklch(0.48 0.051 95)",
+          "oklch(0.6 0.052 95)",
+          "oklch(0.72 0.045 95)",
+          "oklch(0.84 0.037 95)",
+          "oklch(0.95 0.031 95)"
+        ]
+      },
+      "check-edge": {
+        "role": "state",
+        "displayName": "Check Edge",
+        "canonical": "oklch(0.6 0.13 75)",
+        "tonalRamp": [
+          "oklch(0.15 0.073 75)",
+          "oklch(0.26 0.089 75)",
+          "oklch(0.37 0.104 75)",
+          "oklch(0.48 0.12 75)",
+          "oklch(0.6 0.123 75)",
+          "oklch(0.72 0.106 75)",
+          "oklch(0.84 0.089 75)",
+          "oklch(0.95 0.073 75)"
+        ]
+      },
+      "tamarind-night": {
+        "role": "primary",
+        "displayName": "Tamarind at Night",
+        "canonical": "oklch(0.76 0.12 65)",
+        "tonalRamp": [
+          "oklch(0.15 0.067 65)",
+          "oklch(0.26 0.082 65)",
+          "oklch(0.37 0.096 65)",
+          "oklch(0.48 0.111 65)",
+          "oklch(0.6 0.113 65)",
+          "oklch(0.72 0.098 65)",
+          "oklch(0.84 0.082 65)",
+          "oklch(0.95 0.067 65)"
+        ]
+      },
+      "passbook-night": {
+        "role": "neutral",
+        "displayName": "Passbook at Night",
+        "canonical": "oklch(0.17 0.008 60)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 60)",
+          "oklch(0.26 0.005 60)",
+          "oklch(0.37 0.006 60)",
+          "oklch(0.48 0.007 60)",
+          "oklch(0.6 0.008 60)",
+          "oklch(0.72 0.007 60)",
+          "oklch(0.84 0.005 60)",
+          "oklch(0.95 0.004 60)"
+        ]
+      },
+      "page-night": {
+        "role": "neutral",
+        "displayName": "Page at Night",
+        "canonical": "oklch(0.215 0.009 60)",
+        "tonalRamp": [
+          "oklch(0.15 0.005 60)",
+          "oklch(0.26 0.006 60)",
+          "oklch(0.37 0.007 60)",
+          "oklch(0.48 0.008 60)",
+          "oklch(0.6 0.009 60)",
+          "oklch(0.72 0.007 60)",
+          "oklch(0.84 0.006 60)",
+          "oklch(0.95 0.005 60)"
+        ]
+      },
+      "ink-night": {
+        "role": "neutral",
+        "displayName": "Ink at Night",
+        "canonical": "oklch(0.95 0.008 80)",
+        "tonalRamp": [
+          "oklch(0.15 0.004 80)",
+          "oklch(0.26 0.005 80)",
+          "oklch(0.37 0.006 80)",
+          "oklch(0.48 0.007 80)",
+          "oklch(0.6 0.008 80)",
+          "oklch(0.72 0.007 80)",
+          "oklch(0.84 0.005 80)",
+          "oklch(0.95 0.004 80)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "One money figure per screen (kept this month, total balance, account balance). Tabular numerals."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page title; on Home the month name."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Goal names and goal percentages."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Row titles, list amounts, input text, buttons."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, section links, segmented options, toast text."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Hints, dates, nav labels, chart axes. Never below 12px."
+      }
+    },
+    "shadows": [
+      {
+        "name": "segment-selected",
+        "value": "0 1px 2px rgb(0 0 0 / 0.05)",
+        "purpose": "Lifts the selected option off the segmented track."
+      },
+      {
+        "name": "floating-add",
+        "value": "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)",
+        "purpose": "Round Add button above the nav edge."
+      },
+      {
+        "name": "toast",
+        "value": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+        "purpose": "Confirmation toast floating above the nav."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-change",
+        "value": "150ms ease-out",
+        "purpose": "Colour and background changes on selection and hover."
+      },
+      {
+        "name": "toast-in",
+        "value": "200ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Toast rises 8px and fades in. Disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-min",
+        "value": "320px"
+      },
+      {
+        "name": "content-max",
+        "value": "512px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action on a screen: Save, Scan a slip or receipt, Top up.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 7V5a2 2 0 0 1 2-2h2\"/><path d=\"M17 3h2a2 2 0 0 1 2 2v2\"/><path d=\"M21 17v2a2 2 0 0 1-2 2h-2\"/><path d=\"M7 21H5a2 2 0 0 1-2-2v-2\"/><path d=\"M7 12h10\"/></svg><span>สแกนสลิปหรือใบเสร็จ</span></button>",
+      "css": ".ds-btn-primary { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 16px; border: 0; border-radius: 12px; background: var(--brand, oklch(0.46 0.115 50)); color: var(--brand-ink, oklch(0.985 0.008 80)); font-size: 1rem; font-weight: 600; cursor: pointer; transition: filter 150ms ease-out; } .ds-btn-primary:hover { filter: brightness(1.08); } .ds-btn-primary:active { filter: brightness(0.94); } .ds-btn-primary:focus-visible { outline: 2px solid var(--brand, oklch(0.46 0.115 50)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Quieter actions next to a primary: Choose photos, Cancel, the quick actions under Scan.",
+      "html": "<button class=\"ds-btn-secondary\">เลือกรูป</button>",
+      "css": ".ds-btn-secondary { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 16px; border: 1px solid var(--field-line, oklch(0.64 0.012 70)); border-radius: 12px; background: var(--surface, oklch(0.993 0.004 80)); color: var(--ink, oklch(0.23 0.012 60)); font-size: 1rem; font-weight: 500; cursor: pointer; transition: background 150ms ease-out; } .ds-btn-secondary:hover { background: var(--surface-2, oklch(0.94 0.009 80)); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--brand, oklch(0.46 0.115 50)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Amount Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Labelled field; the amount uses headline size and tabular figures. Turns to the check state when OCR guessed it.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">จำนวนเงิน (บาท)</span><input class=\"ds-input\" inputmode=\"decimal\" placeholder=\"0.00\" value=\"450.00\"></label><label class=\"ds-field ds-field-check\"><span class=\"ds-field-label\">ร้านค้า / แหล่งที่มา</span><input class=\"ds-input\" value=\"COFFEE HOUSE\"><span class=\"ds-field-hint\">โปรดตรวจสอบ อ่านจาก OCR</span></label>",
+      "css": ".ds-field { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; display: block; margin-bottom: 16px; } .ds-field-label { display: block; margin-bottom: 6px; font-size: 0.875rem; font-weight: 500; color: var(--ink-2, oklch(0.4 0.012 60)); } .ds-input { box-sizing: border-box; width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid var(--field-line, oklch(0.64 0.012 70)); border-radius: 12px; background: var(--surface, oklch(0.993 0.004 80)); color: var(--ink, oklch(0.23 0.012 60)); font: inherit; font-size: 1rem; font-variant-numeric: tabular-nums; outline: none; transition: border-color 150ms ease-out, box-shadow 150ms ease-out; } .ds-field:first-child .ds-input { font-size: 1.5rem; font-weight: 700; } .ds-input::placeholder { color: var(--muted, oklch(0.5 0.012 60)); } .ds-input:focus { border-color: var(--brand, oklch(0.46 0.115 50)); box-shadow: 0 0 0 2px color-mix(in oklch, var(--brand, oklch(0.46 0.115 50)) 30%, transparent); } .ds-field-check .ds-input { background: var(--warn-soft, oklch(0.95 0.055 95)); border-color: var(--warn-line, oklch(0.6 0.13 75)); } .ds-field-hint { display: block; margin-top: 6px; font-size: 0.75rem; color: var(--ink-2, oklch(0.4 0.012 60)); }"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "custom",
+      "refersTo": "segmented-option-selected",
+      "description": "Single-choice switch (Expense / Income / Transfer, period picker). Radio-group semantics.",
+      "html": "<div class=\"ds-seg\" role=\"radiogroup\" aria-label=\"ประเภทรายการ\"><button class=\"ds-seg-opt\" role=\"radio\" aria-checked=\"true\">รายจ่าย</button><button class=\"ds-seg-opt\" role=\"radio\" aria-checked=\"false\">รายรับ</button><button class=\"ds-seg-opt\" role=\"radio\" aria-checked=\"false\">โอน/เติมเงิน</button></div>",
+      "css": ".ds-seg { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; display: flex; padding: 4px; border-radius: 12px; background: var(--surface-2, oklch(0.94 0.009 80)); } .ds-seg-opt { flex: 1; min-height: 44px; padding: 0 8px; border: 0; border-radius: 8px; background: transparent; color: var(--ink-2, oklch(0.4 0.012 60)); font: inherit; font-size: 0.875rem; font-weight: 500; cursor: pointer; transition: background 150ms ease-out, color 150ms ease-out; } .ds-seg-opt[aria-checked=\"true\"] { background: var(--surface, oklch(0.993 0.004 80)); color: var(--ink, oklch(0.23 0.012 60)); box-shadow: 0 1px 2px rgb(0 0 0 / 0.05); } .ds-seg-opt:focus-visible { outline: 2px solid var(--brand, oklch(0.46 0.115 50)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Category Chip",
+      "kind": "chip",
+      "refersTo": "category-chip-selected",
+      "description": "Tile in the 4-column category grid: tinted line-icon circle above a caption.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\"><span class=\"ds-chip-icon\" style=\"--c: var(--cat-1, #2a78d6)\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z\"/><path d=\"M7 21h10\"/><path d=\"M19.5 12 22 6\"/><path d=\"M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62\"/><path d=\"M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62\"/><path d=\"M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62\"/></svg></span><span>อาหาร</span></button><button class=\"ds-chip\" aria-pressed=\"false\"><span class=\"ds-chip-icon\" style=\"--c: var(--cat-2, #eb6834)\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z\"/><path d=\"M7 21h10\"/><path d=\"M19.5 12 22 6\"/><path d=\"M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62\"/><path d=\"M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62\"/><path d=\"M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62\"/></svg></span><span>เดินทาง</span></button></div>",
+      "css": ".ds-chips { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 360px; } .ds-chip { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 64px; padding: 8px 4px; border: 1px solid var(--line, oklch(0.885 0.01 80)); border-radius: 12px; background: var(--surface, oklch(0.993 0.004 80)); color: var(--ink-2, oklch(0.4 0.012 60)); font: inherit; font-size: 0.75rem; cursor: pointer; } .ds-chip[aria-pressed=\"true\"] { border-color: var(--brand, oklch(0.46 0.115 50)); background: var(--brand-soft, oklch(0.945 0.03 65)); color: var(--ink, oklch(0.23 0.012 60)); font-weight: 600; } .ds-chip-icon { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 9999px; background: color-mix(in oklch, var(--c) 16%, transparent); color: color-mix(in oklch, var(--c) 70%, var(--ink, oklch(0.23 0.012 60))); } .ds-chip:focus-visible { outline: 2px solid var(--brand, oklch(0.46 0.115 50)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Record Row",
+      "kind": "custom",
+      "refersTo": "list-row",
+      "description": "One income or expense in a list panel: tinted icon badge, category and shop, signed amount.",
+      "html": "<div class=\"ds-panel\"><a class=\"ds-row\" href=\"#\"><span class=\"ds-badge\" style=\"--c: var(--cat-1, #2a78d6)\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z\"/><path d=\"M7 21h10\"/><path d=\"M19.5 12 22 6\"/><path d=\"M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62\"/><path d=\"M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62\"/><path d=\"M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62\"/></svg></span><span class=\"ds-row-main\"><span class=\"ds-row-title\">อาหาร</span><span class=\"ds-row-sub\">Big C · เงินสด</span></span><span class=\"ds-row-amt\">-฿1,250.50</span></a><a class=\"ds-row\" href=\"#\"><span class=\"ds-badge\" style=\"--c: var(--cat-1, #2a78d6)\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z\"/><path d=\"M7 21h10\"/><path d=\"M19.5 12 22 6\"/><path d=\"M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62\"/><path d=\"M11.25 3c.27.1.8.53.74 1.36-.05.83-.93 1.2-.98 2.02-.06.78.33 1.24.72 1.62\"/><path d=\"M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.74 1.62\"/></svg></span><span class=\"ds-row-main\"><span class=\"ds-row-title\">เงินเดือน</span><span class=\"ds-row-sub\">กสิกรไทย</span></span><span class=\"ds-row-amt ds-gain\">+฿35,000.00</span></a></div>",
+      "css": ".ds-panel { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; max-width: 380px; padding: 0 16px; border: 1px solid var(--line, oklch(0.885 0.01 80)); border-radius: 16px; background: var(--surface, oklch(0.993 0.004 80)); } .ds-row { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 10px 0; color: var(--ink, oklch(0.23 0.012 60)); text-decoration: none; } .ds-row + .ds-row { border-top: 1px solid var(--line, oklch(0.885 0.01 80)); } .ds-badge { display: flex; align-items: center; justify-content: center; flex-shrink: 0; width: 40px; height: 40px; border-radius: 9999px; background: color-mix(in oklch, var(--c) 16%, transparent); color: color-mix(in oklch, var(--c) 70%, var(--ink, oklch(0.23 0.012 60))); } .ds-row-main { flex: 1; min-width: 0; } .ds-row-title { display: block; font-weight: 500; } .ds-row-sub { display: block; font-size: 0.875rem; color: var(--muted, oklch(0.5 0.012 60)); } .ds-row-amt { font-weight: 600; font-variant-numeric: tabular-nums; } .ds-gain { color: var(--good, oklch(0.47 0.12 150)); } .ds-row:focus-visible { outline: 2px solid var(--brand, oklch(0.46 0.115 50)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Spend Bar",
+      "kind": "custom",
+      "refersTo": "spent-charcoal",
+      "description": "Signature summary on Home: the kept figure over one bar of spent (charcoal) vs kept (Tamarind).",
+      "html": "<div class=\"ds-spend\"><p class=\"ds-spend-label\"><span class=\"ds-key\"></span>เหลือเก็บ</p><p class=\"ds-spend-fig\">฿35,570.50</p><div class=\"ds-bar\" role=\"img\" aria-label=\"ใช้ไป 5% ของรายรับ\"><span class=\"ds-bar-spent\" style=\"width:5%\"></span><span class=\"ds-bar-kept\"></span></div><p class=\"ds-spend-legend\">รายรับ <b>฿37,500.00</b> · รายจ่าย <b>฿1,929.50</b> (5%)</p></div>",
+      "css": ".ds-spend { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; max-width: 360px; color: var(--ink, oklch(0.23 0.012 60)); } .ds-spend-label { display: flex; align-items: center; gap: 6px; margin: 0; font-size: 0.875rem; color: var(--ink-2, oklch(0.4 0.012 60)); } .ds-key { width: 10px; height: 10px; border-radius: 2px; background: var(--brand, oklch(0.46 0.115 50)); } .ds-spend-fig { margin: 0; font-size: 2.25rem; line-height: 2.6rem; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-bar { display: flex; gap: 2px; height: 12px; margin-top: 12px; overflow: hidden; border-radius: 9999px; } .ds-bar-spent { background: var(--expense, oklch(0.42 0.02 60)); border-radius: 9999px 0 0 9999px; } .ds-bar-kept { flex: 1; background: var(--brand, oklch(0.46 0.115 50)); border-radius: 0 9999px 9999px 0; } .ds-spend-legend { margin: 8px 0 0; font-size: 0.875rem; color: var(--ink-2, oklch(0.4 0.012 60)); } .ds-spend-legend b { color: var(--ink, oklch(0.23 0.012 60)); font-weight: 600; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Bottom Navigation",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Five-item bar with a raised round Add button in the middle.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"เมนูหลัก\"><a class=\"ds-nav-item ds-active\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/></svg><span>หน้าหลัก</span></a><a class=\"ds-nav-item\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/></svg><span>วิเคราะห์</span></a><a class=\"ds-nav-add\" href=\"#\"><span class=\"ds-nav-fab\"><svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg></span><span>เพิ่ม</span></a><a class=\"ds-nav-item\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/></svg><span>รายการ</span></a><a class=\"ds-nav-item\" href=\"#\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/></svg><span>บัญชี</span></a></nav>",
+      "css": ".ds-nav { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; display: flex; align-items: flex-end; max-width: 420px; padding: 0 8px; border-top: 1px solid var(--line, oklch(0.885 0.01 80)); background: var(--surface, oklch(0.993 0.004 80)); } .ds-nav-item, .ds-nav-add { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 56px; font-size: 0.75rem; color: var(--ink-2, oklch(0.4 0.012 60)); text-decoration: none; } .ds-nav-item.ds-active { color: var(--brand, oklch(0.46 0.115 50)); font-weight: 600; } .ds-nav-add { margin-top: -16px; justify-content: flex-end; padding-bottom: 6px; } .ds-nav-fab { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 9999px; background: var(--brand, oklch(0.46 0.115 50)); color: var(--brand-ink, oklch(0.985 0.008 80)); box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); } .ds-nav-item:focus-visible { outline: 2px solid var(--brand, oklch(0.46 0.115 50)); outline-offset: 2px; } .ds-nav-add:focus-visible { outline: 2px solid var(--brand, oklch(0.46 0.115 50)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Undo Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Confirmation after save or delete, with Undo. 10 s when Undo is offered, paused while touched.",
+      "html": "<div class=\"ds-toast\" role=\"status\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg><span>บันทึกแล้ว</span><button class=\"ds-toast-undo\">เลิกทำ</button></div>",
+      "css": "@keyframes ds-toast-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } } .ds-toast { font-family: \"Noto Sans Thai\", \"Leelawadee UI\", system-ui, -apple-system, \"Segoe UI\", sans-serif; display: flex; align-items: center; gap: 12px; max-width: 380px; min-height: 48px; padding: 4px 4px 4px 16px; border-radius: 12px; background: var(--ink, oklch(0.23 0.012 60)); color: var(--page, oklch(0.972 0.007 80)); font-size: 0.875rem; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); animation: ds-toast-in 200ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-toast span { flex: 1; } .ds-toast-undo { min-height: 44px; padding: 0 12px; border: 0; border-radius: 8px; background: transparent; color: inherit; font: inherit; font-weight: 600; cursor: pointer; } .ds-toast-undo:hover { text-decoration: underline; text-underline-offset: 4px; } .ds-toast-undo:focus-visible { outline: 2px solid var(--page, oklch(0.972 0.007 80)); outline-offset: 2px; } @media (prefers-reduced-motion: reduce) { .ds-toast { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Passbook",
+    "overview": "Saving looks and behaves like a Thai bank passbook (สมุดบัญชี) that a family keeps on the kitchen shelf: warm paper, dark ink, every line accounted for, one stamp of colour where something needs doing. It is calm and official without being cold. Numbers carry the hierarchy; the interface around them steps back. People open it for ten seconds at a market stall in midday sun, or for ten minutes on the sofa at night, so the light theme is built for glare and the dark theme follows the phone at night.\n\nDensity is moderate and predictable: a 16px page gutter, 56px list rows, 48px fields and buttons, 32px between sections, 12px inside groups. Screens are single-column on the phone, centred in a 512px column on larger screens. Surfaces are flat; depth comes from warm tonal steps between paper, page and husk, never from heavy shadows. Motion is limited to state: a 150ms colour change on selection, a 200ms ease-out rise for the confirmation toast, nothing else, and none at all under reduced motion.\n\nThe system explicitly rejects what PRODUCT.md names: the generic AI template (identical card grids, gradient accents, decorative big-number hero blocks), the cluttered bank app (promo banners, carousels, many competing buttons), childish or gamified finance (mascots, confetti, points, badges) and the cold spreadsheet (raw tables, tiny grey text, no visual guidance).",
+    "keyCharacteristics": [
+      "Warm paper neutrals, deep ledger ink, one Tamarind accent.",
+      "One primary action per screen, everything else quiet.",
+      "Money figures in tabular numerals; the month or the balance is the headline.",
+      "Every guessed value from OCR is visibly marked for checking.",
+      "44px minimum tap targets everywhere, AA contrast in both themes."
+    ],
+    "rules": [
+      {
+        "name": "The One Stamp Rule",
+        "body": "Tamarind appears on at most one large element per screen (the primary button) plus small selection marks. If two Tamarind buttons are visible at once, one of them is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sunlight Rule",
+        "body": "No text lighter than Pencil Grey, no field border lighter than Field Edge. If it cannot be read at a market stall at noon, it does not ship.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sign-Not-Colour Rule",
+        "body": "Income, expense, gain and loss are always told by sign, icon or word first; colour only confirms.",
+        "section": "colors"
+      },
+      {
+        "name": "The Figure-First Rule",
+        "body": "On every screen the most important number is the biggest text. Headings never outsize the money they describe.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Shrinking Rule",
+        "body": "Nothing below 12px, and form inputs stay at 16px so phones never zoom.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper-Not-Plastic Rule",
+        "body": "Panels are never shadowed. If a list or card has a drop shadow, it looks like a 2015 app; use a Ruled Line border instead.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep one Tamarind (oklch(0.46 0.115 50)) primary button per screen; everything else is secondary, text link or icon button.",
+      "Do make the most important number the largest text (Display, 2.25rem, tabular figures).",
+      "Do keep every tap target at least 44px and every field and primary button at 48px.",
+      "Do pair every colour meaning with a sign, icon or word: \"-฿450.00\", an arrow plus \"up 12%\", a warning icon plus \"over budget\".",
+      "Do mark every OCR guess with Check Wash and Check Edge until the user confirms it.",
+      "Do separate rows with 1px Ruled Lines and sections with 32px of space.",
+      "Do use line icons from the shared icon set for categories and accounts, tinted with the category palette.",
+      "Do give every sub-page a back button and every save or delete an Undo toast."
+    ],
+    "donts": [
+      "Don't build the generic AI template: no identical card grids, no gradient accents, no decorative big-number hero blocks with a row of supporting stats.",
+      "Don't build a cluttered bank app: no promo banners, no carousels, no screens with many competing buttons and menus.",
+      "Don't go childish or gamified: no mascots, confetti, points or badges; encouragement stays factual (\"You saved 28% this month\").",
+      "Don't become a cold spreadsheet: no raw tables as the default view, no tiny grey text, no screen without a clear primary action.",
+      "Don't use text lighter than Pencil Grey (oklch(0.5 0.012 60)) on paper, or anything under 12px.",
+      "Don't use emoji as icons; they render differently on every phone.",
+      "Don't shadow panels or lists, and never nest a card inside a card.",
+      "Don't use a border-left or border-right thicker than 1px as a coloured stripe on rows, notes or alerts.",
+      "Don't use green or purple as the brand colour; to Thai users green reads as KBank and purple as SCB.",
+      "Don't reach for a modal first; use inline disclosure (the \"More: note, photo\" row), a toast with Undo, or a page."
+    ]
+  }
+}
