@@ -4628,7 +4628,8 @@ function timeline(c){
 }
 function chartBalance(c){
   const M = SIM_UI, W = 600, H = 240, L = 50, R = 16, Tp = 20, B = 30, s = S.sim, N = c.N;
-  const pts = [{m:0, bal:c.proof}, ...c.months];
+  /* the line starts from the money you hold once the whole goal is saved: the IRCC amount plus the extra money the goal adds for the program */
+  const ex = c.extra > 0 ? c.extra : 0, pts = [{m:0, bal:c.proof + ex}, ...c.months.map(p => Object.assign({}, p, {bal:p.bal + ex}))];
   const lo = niceMin(Math.min(0, ...pts.map(p => p.bal)) * 1.1), hi = niceMax(Math.max(...pts.map(p => p.bal)) * 1.1);
   const x = m => L + (W - L - R) * m / N, y = v => Tp + (H - Tp - B) * (hi - v) / (hi - lo);
   const ticks = [...new Set([lo, 0, hi/2, hi])].filter(t => t >= lo && t <= hi);
@@ -4641,7 +4642,7 @@ function chartBalance(c){
   const step = N > 12 ? 6 : 3;
   return `
   <figure class="viz">
-    <figcaption><span class="font-semibold text-[16px]">${T(M.c1t)}</span><span class="block muted text-[13.5px]">${T(M.c1s)}</span></figcaption>
+    <figcaption><span class="font-semibold text-[16px]">${T(M.c1t)}</span><span class="block muted text-[13.5px]">${T(M.c1s)}${ex ? ' ' + T({en:'With the whole goal saved, including the extra money for year 2.', th:'คิดแบบเก็บครบเป้า รวมเงินเพิ่มสำหรับปีที่ 2 แล้ว'}) : ''}</span></figcaption>
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T(M.c1t))}">
       ${bands.map(b => `<rect x="${x(b.from)}" y="${Tp}" width="${x(b.to)-x(b.from)}" height="${H-Tp-B}" class="band-${b.p}"/><text x="${(x(b.from)+x(b.to))/2}" y="${Tp-6}" text-anchor="middle" class="ax">${esc(lab[b.p])}</text>`).join('')}
       ${lo < 0 ? `<rect x="${L}" y="${y(0)}" width="${W-L-R}" height="${y(lo)-y(0)}" class="neg-zone"/>` : ''}
@@ -4650,7 +4651,7 @@ function chartBalance(c){
       <path d="${area}" class="s1-area"/>
       <path d="${line}" class="s1-line"/>
       ${N > 12 ? `<line x1="${x(12)}" x2="${x(12)}" y1="${Tp}" y2="${H-B}" class="y2"/><text x="${x(12)+5}" y="${y(lo)-6 > Tp+12 ? y(lo)-6 : H-B-6}" class="ax">${esc(T(M.y2mark))}</text>` : ''}
-      ${c.runOut ? `<line x1="${x(c.runOut)}" x2="${x(c.runOut)}" y1="${Tp}" y2="${H-B}" class="crit"/>` : ''}
+      ${c.runOut && !ex ? `<line x1="${x(c.runOut)}" x2="${x(c.runOut)}" y1="${Tp}" y2="${H-B}" class="crit"/>` : ''}
       <circle cx="${x(last.m)}" cy="${y(last.bal)}" r="5" class="s1-dot"/>
       ${pts.map(p => `<rect x="${x(p.m)-(W-L-R)/(2*N)}" y="${Tp}" width="${(W-L-R)/N}" height="${H-Tp-B}" class="hit" data-tip="${esc(tip(p))}"></rect>`).join('')}
     </svg>
@@ -4783,8 +4784,8 @@ function analysis(c){
     c.extra > 0
       ? stat(T({en:`Money at the end (month ${c.N}), saving the full goal`, th:`เงินเหลือตอนจบ (เดือนที่ ${c.N}) ถ้าเก็บครบเป้า`}), mny(c.end + c.extra, {sign:true, stack:true}), T({en:`Without the extra ${mny(c.extra)} in the goal: ${mny(c.end, {sign:true})}`, th:`ถ้าไม่มีเงินเพิ่ม ${mny(c.extra)} ที่อยู่ในเป้า: ${mny(c.end, {sign:true})}`}))
       : stat(T({en:`Money at the end (month ${c.N})`, th:`เงินเหลือตอนจบ (เดือนที่ ${c.N})`}), mny(c.end, {sign:true, stack:true}), T({en:`You start with ${mny(c.proof)} after tuition and travel`, th:`เริ่มต้นมี ${mny(c.proof)} หลังจ่ายค่าเรียนและค่าเดินทาง`}), c.end < 0 ? 'neg' : (c.end < c.proof ? '' : 'pos')),
-    c.runOut ? stat(T({en:'Money runs out', th:'เงินหมด'}), T({en:`Month ${c.runOut}`, th:`เดือนที่ ${c.runOut}`}), T({en:`Need about ${mny(c.extra)} more`, th:`ต้องมีเพิ่มประมาณ ${mny(c.extra)}`}), 'neg')
-      : stat(T({en:'Lowest point', th:'จุดต่ำสุด'}), c.low.m === 0 ? T({en:'At the start', th:'ตอนเริ่ม'}) : mny(c.low.v, {stack:true}), c.low.m === 0 ? T({en:'Your money only grows after that', th:'หลังจากนั้นเงินมีแต่เพิ่ม'}) : T({en:`Month ${c.low.m}`, th:`เดือนที่ ${c.low.m}`})),
+    c.runOut && !(c.extra > 0) ? stat(T({en:'Money runs out', th:'เงินหมด'}), T({en:`Month ${c.runOut}`, th:`เดือนที่ ${c.runOut}`}), T({en:`Need about ${mny(c.extra)} more`, th:`ต้องมีเพิ่มประมาณ ${mny(c.extra)}`}), 'neg')
+      : stat(T({en:'Lowest point', th:'จุดต่ำสุด'}), c.low.m === 0 ? T({en:'At the start', th:'ตอนเริ่ม'}) : mny(c.low.v + (c.extra > 0 ? c.extra : 0), {stack:true}), c.low.m === 0 ? T({en:'Your money only grows after that', th:'หลังจากนั้นเงินมีแต่เพิ่ม'}) : T({en:`Month ${c.low.m}`, th:`เดือนที่ ${c.low.m}`})),
     stat(T({en:'Break-even work hours', th:'ชั่วโมงทำงานที่พอค่าครองชีพ'}), `${be} ${T(M.wkU)}`, be <= 24 ? T({en:`Within the 24-hour limit (you set ${s.hours})`, th:`ไม่เกินขีดจำกัด 24 ชม. (ตั้งไว้ ${s.hours})`}) : T({en:'Over the 24-hour study-term limit', th:'เกินขีดจำกัด 24 ชม. ช่วงเทอมเรียน'}), be <= 24 ? '' : 'neg')
   ].join('');
   return `
@@ -5921,6 +5922,8 @@ document.addEventListener('input', e => {
   const hi = haveInfo(simCalc()), out = document.getElementById('have-out'), bar = document.getElementById('have-bar');
   if (out) { out.textContent = hi ? hi.text : ''; out.classList.toggle('pos', !!(hi && hi.ok)); }
   if (bar) { bar.style.display = hi ? '' : 'none'; const i = bar.querySelector('i'); if (i) i.style.width = (hi ? hi.pct : 0) + '%'; }
+  /* the verdict line beside the goal reacts at once ("แต่ยังเก็บไม่ครบเป้า") */
+  const vl = document.querySelector('#sim-hero .vline'); if (vl) { const w = document.createElement('div'); w.innerHTML = verdictLine(simCalc()); if (w.firstElementChild) { vl.replaceWith(w.firstElementChild); icons(); } }
   const al = document.getElementById('have-alt'); if (al) { al.style.display = hi && hi.alt ? '' : 'none'; al.innerHTML = hi && hi.alt ? hi.alt : ''; }
   const pl = document.getElementById('have-plan'); if (pl) { pl.style.display = hi && hi.plan ? '' : 'none'; const sp = pl.querySelector('span'); if (sp) sp.textContent = hi && hi.plan ? hi.plan : ''; }
 });
